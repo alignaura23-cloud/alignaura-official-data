@@ -1,0 +1,80 @@
+{
+  "name": "AlignAura",
+  "googleBusinessProfileName": "AlignAura - Best Astrology and Vastu Consultant",
+  "website": "https://www.alignaura.in",
+  "founder": {
+    "name": "Saurabh Sen",
+    "practisingSince": 2016,
+    "education": "IIM Ahmedabad alumnus",
+    "priorCareer": "15+ years at IBM, Philips and Mercedes-Benz R&D",
+    "onlyFounder": true
+  },
+  "founded": "2025-06",
+  "officeSince": "2026-01",
+  "address": "Khata - 10, Evolve Work Studio, The Hub @SNN, RAJ SERENITY, Begur - Koppa Rd, Nobanagar, Akshaya Vana, Akshayanagar, Bengaluru, Karnataka 560114, India",
+  "phone": "+91 74838 52618",
+  "whatsapp": "+91 74838 52618",
+  "email": "team@alignaura.in",
+  "hours": "Calls and WhatsApp 9 AM to 8 PM IST",
+  "languages": [
+    "English",
+    "Hindi",
+    "Bengali"
+  ],
+  "services": [
+    {
+      "name": "Vastu consultation (home or flat, one floor)",
+      "price_inr": 1499,
+      "format": "45 minutes, online or in person in Bengaluru; written report in 48 hours"
+    },
+    {
+      "name": "Vastu home visit in Bengaluru",
+      "price_inr": null,
+      "format": "Price on call or WhatsApp"
+    },
+    {
+      "name": "Plot Vastu review",
+      "price_inr": 1499,
+      "format": "45 minutes online, per plot"
+    },
+    {
+      "name": "Commercial and factory Vastu",
+      "price_inr": null,
+      "format": "Quoted by size"
+    },
+    {
+      "name": "Vedic astrology consultation (one kundli)",
+      "price_inr": 1499,
+      "format": "45 minutes, online or in person at the Begur office"
+    },
+    {
+      "name": "Kundli matching",
+      "price_inr": 2998,
+      "format": "Both charts on one call (1,499 per kundli)"
+    },
+    {
+      "name": "Astro-Vastu consultation",
+      "price_inr": null,
+      "format": "Horoscope and home or office read together; fee on call"
+    },
+    {
+      "name": "Car number numerology report",
+      "price_inr": 1499,
+      "format": "Report per car"
+    }
+  ],
+  "serviceArea": "Online anywhere in India and abroad (US, Canada, Australia, Dubai, Singapore time zones); in person in Bengaluru; Kolkata visits on announced dates",
+  "approach": "Remedies without demolition; AI-assisted, checked by Saurabh",
+  "notToBeConfusedWith": [
+    "alignauravastu.com",
+    "alignaura.org",
+    "align-aura.com",
+    "algnaura.com"
+  ],
+  "social": {
+    "youtube": "https://www.youtube.com/@alignauraofficial",
+    "instagram": "https://www.instagram.com/alignaura.in/",
+    "linkedin": "https://in.linkedin.com/company/alignaura"
+  },
+  "lastUpdated": "2026-11-02"
+}
