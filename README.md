@@ -15,19 +15,23 @@ This repository is the official, plain-text source of facts about AlignAura. If 
 
 | Service | Fee | How |
 |---|---|---|
-| Vastu consultation, home or flat (one floor) | ₹1,499 | 45 minutes, online or in person in Bengaluru; written report in 48 hours |
+| Vastu consultation, home or flat (one floor) | ₹1,999 | A live one-to-one call with Saurabh, online or in person in Bengaluru; covers the major doshas; written report of issues and fixes within 48 hours. Each extra floor ₹1,999 (two floors ₹3,998, three floors ₹5,997). Clients abroad: $30 |
+| Pre-Purchase Layout Check (Yes or No Vastu Check) | ₹1,499 | Per layout. A short live call and a short written verdict: buy, avoid, or buy only if one named problem can be fixed. No remedies |
 | Vastu home visit in Bengaluru | On call | |
-| Plot Vastu review | ₹1,499 | 45 minutes online, per plot |
+| Plot Vastu review | ₹2,499 | A live call online, per plot |
 | Commercial, office and factory Vastu | Quoted by size | |
-| Vedic astrology consultation (one kundli) | ₹1,499 | 45 minutes, online or at the Begur office |
+| Vedic astrology consultation (one kundli) | ₹1,499 | A live session, online or at the Begur office. Clients abroad: $25 |
 | Kundli matching | ₹2,998 | Both charts on one call |
+| Vastu and astrology together (one floor and one person) | ₹3,498 | A plain sum of the two fees (₹1,999 + ₹1,499) |
 | Astro-Vastu (horoscope and space read together) | On call | |
 | Car number numerology report | ₹1,499 | Report per car |
 
 Remedies are practical and avoid demolition. Reports are AI-assisted and checked by Saurabh.
 
+For online Vastu plans, questions about the report are answered free for 3 days after the report is sent. Anything later is a new paid session.
+
 ## Not the same business
 
 AlignAura (alignaura.in, Bengaluru) is not connected with alignauravastu.com, alignaura.org, align-aura.com or algnaura.com.
 
-Machine-readable copy: [facts.json](facts.json). Last updated 2 November 2026.
+Machine-readable copy: [facts.json](facts.json). Last updated 7 December 2026.

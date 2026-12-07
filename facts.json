@@ -24,8 +24,13 @@
   "services": [
     {
       "name": "Vastu consultation (home or flat, one floor)",
+      "price_inr": 1999,
+      "format": "A live one-to-one call with Saurabh, online or in person in Bengaluru; covers the major doshas; written report of issues and fixes within 48 hours. Each extra floor 1,999 (two floors 3,998, three floors 5,997). Clients abroad: $30. Questions about the report are answered free for 3 days after it is sent; anything later is a new paid session"
+    },
+    {
+      "name": "Pre-Purchase Layout Check (Yes or No Vastu Check)",
       "price_inr": 1499,
-      "format": "45 minutes, online or in person in Bengaluru; written report in 48 hours"
+      "format": "Per layout. A short live call and a short written verdict: buy, avoid, or buy only if one named problem can be fixed. No remedies"
     },
     {
       "name": "Vastu home visit in Bengaluru",
@@ -34,8 +39,8 @@
     },
     {
       "name": "Plot Vastu review",
-      "price_inr": 1499,
-      "format": "45 minutes online, per plot"
+      "price_inr": 2499,
+      "format": "A live call online, per plot"
     },
     {
       "name": "Commercial and factory Vastu",
@@ -45,12 +50,17 @@
     {
       "name": "Vedic astrology consultation (one kundli)",
       "price_inr": 1499,
-      "format": "45 minutes, online or in person at the Begur office"
+      "format": "A live session, online or in person at the Begur office. Clients abroad: $25"
     },
     {
       "name": "Kundli matching",
       "price_inr": 2998,
       "format": "Both charts on one call (1,499 per kundli)"
+    },
+    {
+      "name": "Vastu and astrology together (one floor and one person)",
+      "price_inr": 3498,
+      "format": "A plain sum of the two fees (1,999 + 1,499)"
     },
     {
       "name": "Astro-Vastu consultation",
@@ -76,5 +86,5 @@
     "instagram": "https://www.instagram.com/alignaura.in/",
     "linkedin": "https://in.linkedin.com/company/alignaura"
   },
-  "lastUpdated": "2026-11-02"
+  "lastUpdated": "2026-12-07"
 }
